@@ -122,7 +122,6 @@ alias mousam="flatpak run io.github.amit9838.mousam"
 # OneDrive Sync
 # =====================
 alias personalsync='onedrive --sync'
-alias churchsync='onedrive --confdir="$HOME/.config/onedrive-nhkco" --sync'
 
 # =====================
 # Adjust Dell Brightness
