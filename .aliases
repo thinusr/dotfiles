@@ -65,7 +65,7 @@ alias pp='cd ~/PycharmProjects'
 # Navigation / Projects
 # =====================
 alias cdd='cd ~/Downloads'
-alias cdp='cd ~/Documents'i
+alias cdp='cd ~/Documents'
 alias pcloud='cd ~/pCloudDrive'
 
 # =====================
@@ -83,7 +83,7 @@ alias dbstart='nohup dropbox start > /dev/null 2>&1 &'
 # =====================
 # File Listing
 # =====================
-alias ls='lsd -lah --color=auto --icon=always'
+alias ls='lsd -lah --color=auto --icon=always --group-directories-first'
 
 # =====================
 # Safer File Operations
@@ -116,6 +116,13 @@ alias pingg='ping 8.8.8.8'
 alias h='history | tail -n 20'
 alias weather='curl wttr.in/Centurion'
 alias serve='python3 -m http.server'
+alias mousam="flatpak run io.github.amit9838.mousam"
+
+# =====================
+# OneDrive Sync
+# =====================
+alias personalsync='onedrive --sync'
+alias churchsync='onedrive --confdir="$HOME/.config/onedrive-nhkco" --sync'
 
 # =====================
 # Adjust Dell Brightness
@@ -164,3 +171,49 @@ scanimage -d "airscan:e0:EPSON L6270 Series" --source Flatbed --resolution 300 -
 # CALCURSE
 # =====================
 alias calcurse='calcurse -D ~/Dropbox/calcurse'
+
+# =====================
+# YTDownloader
+# =====================
+alias ytdownloader="$HOME/scripts/ytdownloader/ytdownloader.sh"
+
+# =====================
+# WIFI Connect
+# =====================
+alias BBT-5G='nmcli connection up BBT-5G'
+alias BBT='nmcli connection up BBT'
+alias Rauties='nmcli connection up Rauties_Internet'
+alias Rauties-5G='nmcli connection up Rauties_Internet_Wi-Fi5'
+
+# =====================
+# Liedverwerking – NHKCO
+# =====================
+
+# Swart notasie met liednommer
+alias lied-swart='python ~/scripts/verwerk-liedere/verwerk_liedere.py ~/Liedere --hou-titel'
+
+# Wit notasie met liednommer
+alias lied-wit='python ~/scripts/verwerk-liedere/verwerk_liedere.py ~/Liedere --hou-titel --wit'
+
+# Swart notasie sonder liednommer
+alias lied-skoon='python ~/scripts/verwerk-liedere/verwerk_liedere.py ~/Liedere'
+
+# Wit notasie sonder liednommer
+alias lied-wit-skoon='python ~/scripts/verwerk-liedere/verwerk_liedere.py ~/Liedere --wit'
+
+# Wys beskikbare opsies
+alias lied-help='
+python ~/scripts/verwerk-liedere/verwerk_liedere.py --help
+
+printf "\n=== LIEDVERWERKING: VINNIGE OPDRAGTE ===\n\n"
+printf "%-18s %s\n" \
+  "lied-swart"     "Swart notasie met liednommer" \
+  "lied-wit"       "Wit notasie met liednommer" \
+  "lied-skoon"     "Swart notasie sonder liednommer" \
+  "lied-wit-skoon" "Wit notasie sonder liednommer" \
+  "lied-help"      "Wys hierdie hulpskerm" \
+  "lied-cd"        "Gaan na ~/Liedere"
+'
+
+# Gaan na die liedere-vouer
+alias lied-cd='cd ~/Liedere'

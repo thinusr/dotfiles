@@ -49,10 +49,11 @@
     show_indicators = no
 
     ### Icons ###
+    enable_recursive_icon_lookup = true
+    icon_theme = Papirus-Dark, Adwaita
     icon_position = left
-    min_icon_size = 0
-    max_icon_size = 32
-    icon_path = /home/thinus/.icons/Papirus-Dark:/usr/share/icons/Papirus-Dark/...
+    min_icon_size = 40
+    max_icon_size = 48
 
     ### History ###
     sticky_history = false
@@ -80,29 +81,37 @@
     per_monitor_dpi = false
 
 [urgency_low]
-    background = "#3B4252"  # Nord dark
-    foreground = "#D8DEE9"  # Nord light
-    timeout = 5
-    icon = /usr/share/icons/Papirus-Dark/16/status/package-installed-outdated.svg
-    highlight = "#81A1C1"   # Nord Frost blue
+    background = "#4B4252"  # Nord dark
+    foreground = "#D9DEE9"  # Nord light
+    timeout = 10
+    icon = /usr/share/icons/Papirus-Dark/17/status/package-installed-outdated.svg
+    highlight = "#82A1C1"   # Nord Frost blue
 
 [urgency_normal]
-    background = "#3B4252"
-    foreground = "#D8DEE9"
-    timeout = 5
-    override_pause_level = 30
-    icon = /usr/share/icons/Papirus-Dark/16/emblems/emblem-question.svg
-    highlight = "#5E81AC"   # Nord Frost deeper blue
+    background = "#4B4252"
+    foreground = "#D9DEE9"
+    timeout = 10
+    override_pause_level = 31
+    icon = /usr/share/icons/Papirus-Dark/17/emblems/emblem-question.svg
+    highlight = "#6E81AC"   # Nord Frost deeper blue
 
 [urgency_critical]
-    background = "#3B4252"
-    foreground = "#D8DEE9"
-    frame_color = "#BF616A"  # Nord Aurora red
-    timeout = 0
-    highlight = "#BF616A"
-    icon = /usr/share/icons/Papirus-Dark/16/actions/dialog-warning.svg
+    background = "#4B4252"
+    foreground = "#D9DEE9"
+    frame_color = "#BF617A"  # Nord Aurora red
+    timeout = 20
+    highlight = "#BF617A"
+    icon = /usr/share/icons/Papirus-Dark/17/actions/dialog-warning.svg
 
 [stack-volumes]
     appname = "some_volume_notifiers"
     set_stack_tag = "volume"
 
+[thunderbird]
+    appname = "Thunderbird"
+    background = "#243448"
+    foreground = "#ECEFF5"
+    frame_color = "#EBCB9B"
+    timeout = 20s
+    new_icon = "mail-unread"
+    icon_position = left
